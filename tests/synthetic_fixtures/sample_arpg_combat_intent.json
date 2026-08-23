@@ -1,0 +1,22 @@
+{
+  "schema_version": "network-intent-v1",
+  "status": "estimated",
+  "direction": "client_to_server",
+  "family": "combat",
+  "intent": "cast_skill",
+  "actor_id": "player_demo_01",
+  "target_id": "npc_demo_01",
+  "client_seq": 100,
+  "idempotency_key": "player_demo_01:100",
+  "transport": {
+    "kind": "documentation_fixture",
+    "tls": "required_outside_loopback"
+  },
+  "payload": {
+    "choice_id": "cleave"
+  },
+  "limitations": [
+    "Synthetic presentation fixture for isolated NetherCore ARPG client testing.",
+    "Does not connect to any live server."
+  ]
+}
